@@ -61,7 +61,7 @@ port | The primary port number to use for the environment. | `3000` | `Number`
 
 ### Example Configuration
 
-> **Tip!**: There is no need to define a baseURL, as explained [here](https://docs.cypress.io/guides/references/configuration.html#Global) in the cypress documentation. WP Cypress knows where to look when running your tests.
+> **Tip!** There is no need to define a baseURL, as explained [here](https://docs.cypress.io/guides/references/configuration.html#Global) in the cypress documentation. WP Cypress knows where to look when running your tests.
 
 **cypress.json**
 ```json
@@ -88,7 +88,7 @@ When testing plugins and themes, there may be additional configuration and set u
 
 ## Getting Started
 
-Once installed, WP Cypress is executable from `./node_modules/.bin`. The available commands are now available to run in your project root directory:
+Once installed, WP Cypress is executable from `./node_modules/.bin`. These commands are now available to run in your project root directory:
 
 Name |  Description | Example
 --- | --- | ---
