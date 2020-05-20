@@ -48,7 +48,7 @@ module.exports = async (on, config) => {
 
 ## Configuration
 
-Configuration options are added to the [cypress configuration](https://docs.cypress.io/guides/references/configuration.html#Options) in `cypress.json`
+Configuration options are added to the [cypress configuration](https://docs.cypress.io/guides/references/configuration.html#Options) in `cypress.json` under the `wp` key.
 
 Name |  Description | Example | Type(s)
 --- | --- | --- | ---
@@ -57,6 +57,28 @@ timezone | The timezone of the WordPress install. | `"Europe/London"` | `String`
 plugins | Relative path(s) to a plugin file or directory, supports globbing. | `["./plugins/*"]` | `Array`
 themes | Relative path(s) to a theme directory, supports globbing. The first theme in the array will be activated. | `["./"]` | `Array`
 config | Config variables added to `wp-config.php` | `{ "WP_DEBUG": false }` | `Object`
+
+### Example Configuration
+
+**cypress.json**
+```json
+{
+  "pageLoadTimeout": 30000,
+  "wp": {
+    "version": ["5.3.2", "5.4"],
+    "timezone": "Europe/London",
+    "plugins": [
+      "./plugins/*"
+    ],
+    "themes": [
+      "./theme"
+    ],
+    "config": {
+      "WP_DEBUG": false
+    }
+  }
+}
+```
 
 ### Additional Configuration
 
