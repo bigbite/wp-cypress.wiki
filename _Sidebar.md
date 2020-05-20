@@ -4,3 +4,5 @@
 - [Getting Started](https://github.com/bigbite/wp-cypress/wiki#getting-started)
 - [Core Concepts](https://github.com/bigbite/wp-cypress/wiki/Core-Concepts)
 - [API](https://github.com/bigbite/wp-cypress/wiki/API)
+- [Examples](https://github.com/bigbite/wp-cypress/wiki/Examples)
+- [Troubleshooting](https://github.com/bigbite/wp-cypress/wiki/Troubleshooting)
