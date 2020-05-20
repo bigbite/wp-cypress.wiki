@@ -1,0 +1,4 @@
+- [Requirements](https://github.com/bigbite/wp-cypress/wiki#requirements)
+- [Installation](https://github.com/bigbite/wp-cypress/wiki#installation)
+- [Configuration](https://github.com/bigbite/wp-cypress/wiki#configuration)
+- [Getting Started](https://github.com/bigbite/wp-cypress/wiki#getting-started)
