@@ -2,10 +2,10 @@
 
 ## Requirements
 
-WP Cypress is an npm package that is designed to be installed on a per project basis. Before installing, ensure you have the following installed on your machine:
+WP Cypress is an npm package that is designed to be installed on a per project basis. Please ensure your machine has the following requirements installed.
 
 - Node
-- Yarn
+- Yarn or npm
 - Docker
 - Composer
 
@@ -53,12 +53,15 @@ Configuration options are added to the [cypress configuration](https://docs.cypr
 Name |  Description | Example | Type(s)
 --- | --- | --- | ---
 version | The version(s) of WordPress to run tests. | `["5.3.2, "5.4"]` | `Array`, `String`
-timezone | The timezone of the WordPress install. | `"Europe/London"` | `String`
 plugins | Relative path(s) to a plugin file or directory, supports globbing. | `["./plugins/*"]` | `Array`
 themes | Relative path(s) to a theme directory, supports globbing. The first theme in the array will be activated. | `["./"]` | `Array`
 config | Config variables added to `wp-config.php` | `{ "WP_DEBUG": false }` | `Object`
+timezone | The timezone of the WordPress install. | `"Europe/London"` | `String`
+port | The primary port number to use for the environment. | 3000 | `Number`
 
 ### Example Configuration
+
+> **Tip!**: There is no need to define a baseURL, as explained [here](https://docs.cypress.io/guides/references/configuration.html#Global) in the cypress documentation. WP Cypress knows where to look when running your tests.
 
 **cypress.json**
 ```json
@@ -66,7 +69,6 @@ config | Config variables added to `wp-config.php` | `{ "WP_DEBUG": false }` | `
   "pageLoadTimeout": 30000,
   "wp": {
     "version": ["5.3.2", "5.4"],
-    "timezone": "Europe/London",
     "plugins": [
       "./plugins/*"
     ],
@@ -82,7 +84,7 @@ config | Config variables added to `wp-config.php` | `{ "WP_DEBUG": false }` | `
 
 ### Additional Configuration
 
-When testing plugins and themes, there may be additional configuration and set up that is required to test certain requirements or features. A common solution to this is to create a plugin that handles this and ensure it is installed by adding it to the plugins configuration array.
+When testing plugins and themes, there may be additional configuration and set up that is required to test certain requirements or features. A common solution to this is to create a plugin that handles this and ensure it is installed by adding it to the plugins configuration array. Alternatively, you may wish to read WP Cypress's [core concepts](https://github.com/bigbite/wp-cypress/wiki/Core-Concepts) to learn about how you can leverage Seeds to handle any set up.
 
 ## Getting Started
 
@@ -96,10 +98,8 @@ wp | Execute the WordPress CLI in the running container | `yarn run wp-cypress w
 
 > Stuck? Try running `yarn run wp-cypress --help`
 
-Start a test environment by running `yarn run wp-cypress start` in your project root directory. This may take a while as it builds and starts a new docker container. However, you only need to run this once. This commands also acts as a restart, firstly removing any containers and volumes before starting the docker container.
+By default, WP Cypress will run on port 80 and be available to access at `http://localhost` unless a custom port number is specified in the configuration options. Start a test environment by running `yarn run wp-cypress start` in your project root directory. This may take a while as it builds and starts a new docker container - however, subsequent builds will be quicker.
 
-Once it is running there is no need to re-start it every time you run cypress. WP Cypress will handle resetting the environment between each suite of integration tests.
+### What next?
 
-You can now start writing tests! Please refer to the [Cypress documentation](https://docs.cypress.io/guides/overview/why-cypress.html#In-a-nutshell) for more information.
-
-
+You can now start writing tests! If you're new to Cypress, the [Cypress documentation](https://docs.cypress.io/guides/overview/why-cypress.html#In-a-nutshell) is a great place to start learning about how to write tests in Cypress.
