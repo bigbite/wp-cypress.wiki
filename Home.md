@@ -57,7 +57,7 @@ plugins | Relative path(s) to a plugin file or directory, supports globbing. | `
 themes | Relative path(s) to a theme directory, supports globbing. The first theme in the array will be activated. | `["./"]` | `Array`
 config | Config variables added to `wp-config.php` | `{ "WP_DEBUG": false }` | `Object`
 timezone | The timezone of the WordPress install. | `"Europe/London"` | `String`
-port | The primary port number to use for the environment. | 3000 | `Number`
+port | The primary port number to use for the environment. | `3000` | `Number`
 
 ### Example Configuration
 
