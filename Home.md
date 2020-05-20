@@ -100,5 +100,6 @@ Start a test environment by running `yarn run wp-cypress start` in your project 
 
 Once it is running there is no need to re-start it every time you run cypress. WP Cypress will handle resetting the environment between each suite of integration tests.
 
+You can now start writing tests! Please refer to the [Cypress documentation](https://docs.cypress.io/guides/overview/why-cypress.html#In-a-nutshell) for more information.
 
 
