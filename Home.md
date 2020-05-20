@@ -1,5 +1,7 @@
 > **WP Cypress is in active development, the API may be unstable until `v1.0`. Where possible, we will try to maintain backwards compatibility.**
 
+# Getting Started
+
 ## Requirements
 
 WP Cypress is an npm package that is designed to be installed on a per project basis. Before installing, ensure you have the following installed on your machine:
