@@ -100,6 +100,10 @@ wp | Execute the WordPress CLI in the running container | `yarn run wp-cypress w
 
 By default, WP Cypress will run on port 80 and be available to access at `http://localhost` unless a custom port number is specified in the configuration options. Start a test environment by running `yarn run wp-cypress start` in your project root directory. This may take a while as it builds and starts a new docker container - however, subsequent builds will be quicker.
 
+### Having Trouble?
+
+Try running `yarn run wp-cypress --help` or please refer to [Troubleshooting](https://github.com/bigbite/wp-cypress/wiki/Troubleshooting`) for common issues.
+
 ### What next?
 
 You can now start writing tests! If you're new to Cypress, the [Cypress documentation](https://docs.cypress.io/guides/overview/why-cypress.html#In-a-nutshell) is a great place to start learning about how to write tests in Cypress.
