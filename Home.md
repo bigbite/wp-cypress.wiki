@@ -52,7 +52,7 @@ Configuration options are added to the [cypress configuration](https://docs.cypr
 
 Name |  Description | Example | Type(s)
 --- | --- | --- | ---
-version | The version(s) of WordPress to run tests against. | `["5.3.2, "5.4"]` | `Array`, `String`
+version | The version(s) of WordPress to run tests against. | `["5.3.2", "5.4"]` | `Array`, `String`
 plugins | Relative path(s) to a plugin file or directory, supports globbing. | `["./plugins/*"]` | `Array`
 themes | Relative path(s) to a theme directory, supports globbing. The first theme in the array will be activated. | `["./"]` | `Array`
 config | Config variables added to `wp-config.php` | `{ "WP_DEBUG": false }` | `Object`
