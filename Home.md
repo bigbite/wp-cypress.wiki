@@ -103,7 +103,7 @@ By default, WP Cypress will run on port 80 and be available to access at `http:/
 
 ### Having Trouble?
 
-Try running `yarn run wp-cypress --help` or please refer to [Troubleshooting](https://github.com/bigbite/wp-cypress/wiki/Troubleshooting`) for common issues.
+Try running `yarn run wp-cypress --help` or please refer to [Troubleshooting](https://github.com/bigbite/wp-cypress/wiki/Troubleshooting) for common issues.
 
 ### What next?
 
