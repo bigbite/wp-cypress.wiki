@@ -44,7 +44,7 @@ module.exports = async (on, config) => {
 }
 ```
 
-6. Update `/cypress.json` with your configuration.
+6. Update `/cypress.json` with [your configuration](#configuration).
 
 7. Initialize WP Cypress
 
