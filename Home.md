@@ -46,6 +46,12 @@ module.exports = async (on, config) => {
 
 6. Update `/cypress.json` with your configuration.
 
+7. Initialize WP Cypress
+
+```sh
+yarn run wp-cypress start
+```
+
 ## Configuration
 
 Configuration options are added to the [cypress configuration](https://docs.cypress.io/guides/references/configuration.html#Options) in `cypress.json` under the `wp` key.
