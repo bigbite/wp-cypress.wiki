@@ -1,48 +1,15 @@
-Automated tests tend to consist of four steps: setup, exercise, verification and teardown.
+Automated tests tend to consist of four steps: 
+
+1. Setup
+1. Exercise
+1. Verification
+1. Teardown
 
 ## Step One: Setup
 
-In the first step, setup, we create the data and environment that the test needs in order run. WP Cypress handles creating an environment but we also might need to perform additional set up before specific tests or populate the database with test data. In WP Cypress we can handle this using Seeds.
+In the first step, setup, we create the data and environment that the test needs in order run. WP Cypress handles creating an environment but we may also need to perform additional set up before specific tests or populate the database with test data. To help with this, WP Cypress allows you to seed the database using seeds and fixtures. Seeds execute PHP in the running container allowing you to perform any required logic you need to populate your database with data. Alongside this you can use fixtures as a way to create data in a structured way.
 
-Seeds execute PHP in the running container allowing you to perform any required logic you need to set up your environment. Alongside this there are some helpful tools to generate dummy data for testing.
-
-Seeds are used for two things:
-
-- Populate the database with data.
-- Perform any set up that is required before a test suite.
-
-In the `cypress` directory a new directory should be installed called `seeds`. By default there will already be one Seed; `Init`. As its name suggests, this will be ran when the container is initialised and each time the environment is reset between tests which makes it a good candidate perform any set up that is required for all tests.
-
-For individual test suites you may wish to add more seeds, any file in the `seeds` directory is auto-loaded to be executed at a later date. To execute a seed you have create use the seed command `cy.seed('SeedName')`.
-
-> **Tip!** A good place to execute a seed could be in a cypress hook. [Learn More](https://docs.cypress.io/guides/core-concepts/writing-and-organizing-tests.html#Hooks)
-
-### Example Seed
-
-###### /cypress/seeds/MySeeder.php
-```php
-<?php
-
-use \WP_Cypress\Seeder\Seeder;
-
-class MySeeder extends Seeder {
-    public function run() {
-        $title = $this->faker->sentence();
-
-        $this->generate->posts( [
-            'post_title' => $title,
-            'import_id'  => 10,
-         ], 1 );
-
-        $this->generate->comments( [
-            'comment_post_ID' => 20,
-        ], 10 );
-    }
-}
-```
-> **Important!** The file's name must match the name of the class.
-
-For more information on `\WP_Cypress\Seeder` see the [API documentation](https://github.com/bigbite/wp-cypress/wiki/API#Seeder).
+Head to the [documentation](https://github.com/bigbite/wp-cypress/wiki/seeds-and-fixtures) on Seeds and Fixtures and to learn more about how you can use them.
 
 ## Step Two: Exercise
 
@@ -66,8 +33,8 @@ In the third step, assertion, we ask, “Did the code do the thing it was expect
 
 Finally, in teardown, we put the application back the way we found it before running any more tests. In WP Cypress this is handled before each describe block so you don't have to worry about it. This process consists of:
 
-1. Ensuring the correct version[s] of WordPress are running for the current block of tests.
+1. Ensuring the correct version of WordPress are running for the current block of tests.
 2. Re-setting the database.
 3. Re-installing WordPress.
 4. Re-activating the relevant themes and plugins.
-5. Re-running the `Init` seed.
+5. Re-running the `DefaultSeeder` seed.
