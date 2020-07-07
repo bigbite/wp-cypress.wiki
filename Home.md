@@ -65,6 +65,7 @@ themes | Relative path(s) to a theme directory, supports globbing. The first the
 config | Config variables added to `wp-config.php` | `{ "WP_DEBUG": false }` | `Object`
 timezone | The timezone of the WordPress install. | `"Europe/London"` | `String`
 port | The primary port number to use for the environment. | `3000` | `Number`
+seedsPath | The location of the seeds directory. | `"cypress/seeds"` | `String`
 
 ### Example Configuration
 
@@ -113,4 +114,10 @@ Try running `yarn run wp-cypress --help` or please refer to [Troubleshooting](ht
 
 ### What next?
 
-You can now start writing tests! If you're new to Cypress, the [Cypress documentation](https://docs.cypress.io/guides/overview/why-cypress.html#In-a-nutshell) is a great place to start learning about how to write tests in Cypress.
+- Start writing tests! If you're new to Cypress, the [Cypress documentation](https://docs.cypress.io/guides/overview/why-cypress.html#In-a-nutshell) is a great place to start learning about how to write tests in Cypress.
+
+- Learn more about how to use wp-cypress:
+  -  [Core Concepts](https://github.com/bigbite/wp-cypress/wiki/Core-Concepts)
+  -  [Seeds and Fixtures](https://github.com/bigbite/wp-cypress/wiki/Seeds-and-Fixtures)
+  -  [Cypress Commands](https://github.com/bigbite/wp-cypress/wiki/Cypress-Commands)
+  -  [Authentification and Users](https://github.com/bigbite/wp-cypress/wiki/Seeds-and-Fixtures)

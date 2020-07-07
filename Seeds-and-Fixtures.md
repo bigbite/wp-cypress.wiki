@@ -31,7 +31,7 @@ class DefaultSeeder extends Seeder {
 
 Fixture classes are also stored in the `seeds` directory. Fixture classes may have any name you wish, but again, you should probably follow some sensible convention, such as `CommentFixture`.
 
-A fixture needs two methods: `defaults` and `generate`. Defaults generate the default properties  and the generate function performs the required logic that is ran on create to add a single record, whatever it may be, to your database. You can use some of WP_Cypress's utility functions to help and also when creating dummy data you have access to a `Faker` factory. You can read faker's documentation [here](https://github.com/fzaninotto/Faker#create-fake-data)
+A fixture needs two methods: `defaults` and `generate`. Defaults generate the default properties  and the generate function performs the required logic that is ran on create to add a single record, whatever it may be, to your database. You can use some of WP_Cypress's utility functions to help and also when creating dummy data you have access to a `Faker` factory. You can read faker's documentation [here](https://github.com/fzaninotto/Faker#create-fake-data).
 
 ```php
 <?php
@@ -60,11 +60,6 @@ class ExampleCommentFixture extends Fixture {
 This will be autoloaded and can be executed in any seeder:
 
 ```php
-/**
- * Run the database seeds.
- *
- * @return void
- */
 public function run() {
 	( new Fixtures\Post([
 		'import_id'  => 10,
@@ -80,11 +75,6 @@ public function run() {
 Within any Seeder class, you may use the call method to execute additional seed classes. Using the call method allows you to break up your database seeding into multiple files so that no single seeder class becomes overwhelmingly large while allowing you to execute them in a particular order. Pass the name of the seeder class you wish to run:
 
 ```php
-/**
- * Run the database seeds.
- *
- * @return void
- */
 public function run()
 {
     $this->call([

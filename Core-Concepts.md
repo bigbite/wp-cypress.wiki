@@ -23,7 +23,7 @@ describe('Visit a post', () => {
 });
 ```
 
-For a list of available commands provided by WP Cypress, please refer to the [API documentation](https://github.com/bigbite/wp-cypress/wiki/API#Commands).
+For a list of available commands provided by WP Cypress, please refer to [Cypress Commands](https://github.com/bigbite/wp-cypress/wiki/Cypress-Commands).
 
 ## Step Three: Assertion
 
