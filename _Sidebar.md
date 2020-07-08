@@ -4,7 +4,7 @@
 - [Getting Started](https://github.com/bigbite/wp-cypress/wiki#getting-started)
 - [Core Concepts](https://github.com/bigbite/wp-cypress/wiki/Core-Concepts)
 - [Seeds and Fixtures](https://github.com/bigbite/wp-cypress/wiki/Seeds-and-Fixtures)
-- [Auth and Users](https://github.com/bigbite/wp-cypress/wiki/Authentification-and-Users)
+- [Auth and Users](https://github.com/bigbite/wp-cypress/wiki/Auth-and-Users)
 - [Cypress Commands](https://github.com/bigbite/wp-cypress/wiki/Cypress-Commands)
 - [Examples](https://github.com/bigbite/wp-cypress/wiki/Examples)
 - [Troubleshooting](https://github.com/bigbite/wp-cypress/wiki/Troubleshooting)
