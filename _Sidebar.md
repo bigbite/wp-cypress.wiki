@@ -5,6 +5,6 @@
 - [Core Concepts](https://github.com/bigbite/wp-cypress/wiki/Core-Concepts)
 - [Seeds and Fixtures](https://github.com/bigbite/wp-cypress/wiki/Seeds-and-Fixtures)
 - [Authentification and Users](https://github.com/bigbite/wp-cypress/wiki/Authentification-and-Users)
-- [Cypress Commands](https://github.com/bigbite/wp-cypress/Cypress-Commands)
+- [Cypress Commands](https://github.com/bigbite/wp-cypress/wiki/Cypress-Commands)
 - [Examples](https://github.com/bigbite/wp-cypress/wiki/Examples)
 - [Troubleshooting](https://github.com/bigbite/wp-cypress/wiki/Troubleshooting)
