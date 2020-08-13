@@ -59,9 +59,11 @@ Configuration options are added to the [cypress configuration](https://docs.cypr
 Name |  Description | Example | Type(s)
 --- | --- | --- | ---
 version | The version(s) of WordPress to run tests against. | `["5.3.2", "5.4"]` | `Array`, `String`
-mu-plugins | Relative path to an mu-plugin directory | `"./mu-plugins"` | `String`
-plugins | Relative path(s) to a plugin file or directory, supports globbing. | `["./plugins/*"]` | `Array`
-themes | Relative path(s) to a theme directory, supports globbing. The first theme in the array will be activated. | `["./"]` | `Array`
+wp-content | Relative path to a wp-content directory to be mounted in the container. | `"./wp-content"` | `String`
+vip | If true, will install the vip mu plugins folder add the vip config to the wp-config and will expect your wp-content folder to mirror a vip go skeleton environment. | `true` | `Boolean`
+mu-plugins | Relative path to an mu-plugin directory. It will override the mu plugin directory in your wp-content if provided. If vip is true, it will be ignored. | `"./mu-plugins"` | `String`
+plugins | Relative path(s) to additional plugins to be mounted, supports globbing. | `["./plugins/*"]` | `Array`
+themes | Relative path(s) to additional themes to be mounted, supports globbing. The first theme in the array will be activated. | `["./"]` | `Array`
 config | Config variables added to `wp-config.php` | `{ "WP_DEBUG": false }` | `Object`
 timezone | The timezone of the WordPress install. | `"Europe/London"` | `String`
 port | The primary port number to use for the environment. | `3000` | `Number`
