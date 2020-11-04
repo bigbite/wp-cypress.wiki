@@ -56,5 +56,5 @@ public function run() {
 Then to log in as this user in your cypress tests you can use the `switchUser` command:
 
 ```js
-cy.switchUser('exampleuser', 'password123');
+cy.switchUser('exampleuser');
 ```
