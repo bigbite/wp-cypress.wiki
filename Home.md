@@ -56,6 +56,8 @@ Configuration options are added to the [cypress configuration](https://docs.cypr
 
 ### Example Configurations
 
+##### Plugins/Themes
+
 ```json
 {
  "wp": {
