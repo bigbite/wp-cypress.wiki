@@ -1,6 +1,7 @@
 - [Requirements](https://github.com/bigbite/wp-cypress/wiki#requirements)
 - [Installation](https://github.com/bigbite/wp-cypress/wiki#installation)
 - [Configuration](https://github.com/bigbite/wp-cypress/wiki#configuration)
+  - [Configuration Options](https://github.com/bigbite/wp-cypress/wiki/Configuration-Options)
 - [Getting Started](https://github.com/bigbite/wp-cypress/wiki#getting-started)
 - [Core Concepts](https://github.com/bigbite/wp-cypress/wiki/Core-Concepts)
 - [Seeds and Fixtures](https://github.com/bigbite/wp-cypress/wiki/Seeds-and-Fixtures)
