@@ -1,0 +1,104 @@
+| Property                  | Required              
+| ------------------------  | -------- 
+| [version](#version)       | Required 
+| [seedsPath](#seedspath)   | Optional 
+| [multisite](#multisite)   | Optional 
+| [url](#url)               | Optional 
+| [port](#port)             | Optional 
+| [configFile](#configfile) | Optional 
+| [config](#config)         | Optional 
+| [timezone](#timezone)     | Optional 
+| [muPlugins](#muplugins)   | Optional 
+| [wpContent](#wpcontent)   | Optional 
+
+## version
+
+-   Type: any of the folllowing: `string` or `array`
+-   Example: `[5.4, 5.5]`
+
+## seedsPath
+
+-   Type: `string`
+-   Example: `cypress/seeds`
+
+## multisite
+
+-   Type: any of the folllowing: `boolean` or `string`
+-   Example: `true`
+
+## url
+
+-   Type: any of the folllowing: `boolean` or `string`
+-   Example: `my-wordpress-site.test`
+
+## port
+
+-   Type: `number`
+-   Example: `3000`
+
+## configFile
+
+-   Type: `string`
+-   Example: `path/to/config.php`
+
+### constraints
+
+**pattern**: the string must match the following regular expression: 
+
+```regexp
+^.*.php$
+```
+
+[try pattern](https://regexr.com/?expression=%5E.*.php%24 "try regular expression with regexr.com")
+
+## config
+
+-   Type: `object` 
+
+## timezone
+
+-   Type: `string`
+
+## muPlugins
+
+`muPlugins`
+
+-   Type: `object` 
+
+| Property      | Required                                                       |
+| ------------- | -------- 
+| [vip](#vip)   | Optional 
+| [path](#path) | Optional 
+
+### vip
+
+-   Type: `boolean`
+
+### path
+
+-   Type: `string`
+
+## wpContent
+
+`wpContent`
+
+-   Type: `object` 
+
+| Property      | Required                                                       |
+| ------------- | -------- 
+| [path](#path) | Required
+| [activeTheme](#activeTheme) | Optional 
+| [activePlugins](#activePlugins) | Optional 
+
+## path
+
+-   Type: `string`
+-   Example: `path/to/wp-content`
+
+## activeTheme
+
+-   Type: `string`
+
+## activePlugins
+
+-   Type: `string[]`
