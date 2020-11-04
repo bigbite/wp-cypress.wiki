@@ -138,7 +138,7 @@ Configuration options are added to the [cypress configuration](https://docs.cypr
     "wpContent": {
       "path": "./wp-content",
       "activeTheme": "twentynineteen",
-      "activePlugins": ["liam-test"]
+      "activePlugins": ["my-plugin", "askimet"]
     },
     "muPlugins": {
       "vip": true
