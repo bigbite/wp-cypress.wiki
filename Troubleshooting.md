@@ -17,3 +17,7 @@ module.exports = process.env.CYPRESS_INTERNAL_ENV
 ## Docker File Sharing on Mac
 
 You need to enable file sharing to allow local directories on the Mac to be shared with Linux containers. See more https://docs.docker.com/docker-for-mac/#file-sharing 
+
+## Cypress Preprocessor
+
+If you are using a plugin that uses the cypress pre processor, you will not be able to specify multiple versions of WordPress to run tests against. We are working on a fix for this but until then the workaround is to stick to a single WordPress version.
