@@ -12,4 +12,4 @@ visitAdmin | Visit the WordPress admin panel | None | `cy.visitAdmin()`
 editPost | Visit the a post's edit page | Post ID `[Number]` | `cy.editPost(1)`
 saveCurrentPost | If on a post's edit page, save the post | None | `cy.saveCurrentPost()`
 setSelection | If a text input is active, set the selection. | Text to Select `[String]` | `cy.get('.editable-element').click().setSelection('selection')`
-switchUser | Log in as a different user. | User `[String]`, Password `[String]` | `cy.switchUser('editor', 'password')`
+switchUser | Log in as a different user. | User `[String]`` | `cy.switchUser('editor')`
