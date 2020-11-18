@@ -6,6 +6,7 @@ WP Cypress is an npm package that is designed to be installed on a per project b
 
 - Node
 - Yarn or npm
+- Docker
 
 ## Installation
 
