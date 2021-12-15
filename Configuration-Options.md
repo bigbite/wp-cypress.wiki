@@ -5,6 +5,7 @@
 | [multisite](#multisite)   | Optional 
 | [url](#url)               | Optional 
 | [port](#port)             | Optional 
+| [dbPort](#dbport)         | Optional 
 | [configFile](#configfile) | Optional 
 | [config](#config)         | Optional 
 | [timezone](#timezone)     | Optional 
@@ -35,6 +36,11 @@
 
 -   Type: `number`
 -   Example: `3000`
+
+## dbPort
+
+-   Type: `number`
+-   Example: `3307`
 
 ## configFile
 
