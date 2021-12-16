@@ -4,7 +4,7 @@
 
 WP Cypress is an npm package that is designed to be installed on a per project basis. Please ensure your machine has the following requirements installed.
 
-- Node
+- Node [version: `>=12.22.0`]
 - Yarn or npm
 - Docker
 
