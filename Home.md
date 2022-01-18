@@ -33,7 +33,7 @@ yarn add @bigbite/wp-cypress --dev
 import '@bigbite/wp-cypress/lib/cypress-support';
 ```
 
-5. Add the plugin to `/cypress/plugin/index.js`.
+5. Add the plugin to `/cypress/plugins/index.js`.
 
 ```javascript
 const wpCypressPlugin = require('@bigbite/wp-cypress/lib/cypress-plugin');
