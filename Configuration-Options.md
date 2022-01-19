@@ -12,6 +12,7 @@
 | [muPlugins](#muplugins)   | Optional | `null`
 | [wpContent](#wpcontent)   | Optional | `null`
 | [locale](#locale)         | Optional | `en_US`
+| [phpVersion](#phpversion) | Optional | `7.4`
 
 ## version
 
@@ -115,3 +116,9 @@
 Set the locale of WordPress. Any locale set is dependent on compatibility as outlined in the [WordPress polyglot and locales page.](https://make.wordpress.org/polyglots/teams/)
 
 - Type: `string`
+
+## phpVersion
+
+Set the version of PHP to run the WP-Cypress environment on.
+
+- Type: `number`
