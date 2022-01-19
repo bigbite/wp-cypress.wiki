@@ -83,3 +83,52 @@ public function run()
 }
 ```
 
+## Clean and Refreshing Seeds
+
+When running your Cypress tests you may find that you want to clean up your seeders and/or database between tests. In your Seeder class you can add a `clean()` method along-side your `run()` method mentioned above to provide the necessary processes to ensure you can undo any changes made to the database and have your tests run fresh when you need them to.
+
+```php
+<?php
+
+use WP_Cypress\Seeder\Seeder;
+
+class CategoriesSeeder extends Seeder {
+	const CATEGORIES = [
+		'Test',
+		'New Test',
+	];
+
+	public function run() {
+		foreach( self::CATEGORIES as $category ) {
+			wp_insert_term( $category, 'category' );
+		}
+	}
+
+	public function clean() {
+		foreach( self::CATEGORIES as $category ) {
+			$term = get_term_by( 'name', $category, 'category' );
+			wp_delete_term( $term->term_id, 'category' );
+		}
+	}
+}
+```
+
+You can run the seeder `clean()` method in your tests by using `cy.cleanThenSeed()` to run the clean before executing your seeder, or `cy.seedClean()` to run the clean up on its own.
+
+```js
+describe("Categories.", () => {
+  before(() => {
+    cy.cleanThenSeed("CategoriesSeeder"); // Run the cleaner then seed.
+  });
+
+  it("I can add a new category.", () => {
+    cy.visitAdmin();
+    cy.visit("/wp-admin/edit-tags.php?taxonomy=category");
+    // ...
+  });
+
+  after(() => {
+    cy.seedClean("CategoriesSeeder"); // Only clean, no seeding.
+  });
+});
+```
