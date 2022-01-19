@@ -2,7 +2,9 @@
 Command | Description | Params | Example
 --- | --- | --- | ---
 wp | Execute the WP CLI | Command `[String]` | `cy.wp('cli version')`
-seed | Execute the WP CLI | Seed Name `[String]` | `cy.seed('MySeeder')`
+seed | Seed the database with the given seeder | Seed Name `[String]` | `cy.seed('MySeeder')`
+cleanThenSeed | Run the seeder clean method then seed the database | Seed Name `[String]` | `cy.cleanThenSeed('MySeeder')`
+seedClean | Run the seeder clean method | Seed Name `[String]` | `cy.seedClean('MySeeder')`
 installTheme | Install a theme | Theme Name `[String]` |`cy.installTheme('my-theme')`
 activateTheme | Activate a theme | Theme Name `[String]` |`cy.activateTheme('my-theme')`
 installPlugin | Install a plugin | Plugin Name `[String]` |`cy.installPlugin('my-plugin')`
