@@ -13,6 +13,7 @@
 | [wpContent](#wpcontent)   | Optional | `null`
 | [locale](#locale)         | Optional | `en_US`
 | [phpVersion](#phpversion) | Optional | `7.4`
+| [phpMemoryLimit](#phpMemoryLimit) | Optional | `128M`
 
 ## version
 
@@ -122,3 +123,10 @@ Set the locale of WordPress. Any locale set is dependent on compatibility as out
 Set the version of PHP to run the WP-Cypress environment on.
 
 - Type: `number`
+
+## phpMemoryLimit
+
+Set the memory limit of PHP running on the created environment.
+
+- Type: `string`
+- Example: `1G` - 1 Gigabyte
