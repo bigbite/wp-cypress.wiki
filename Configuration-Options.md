@@ -1,17 +1,17 @@
-| Property                  | Required              
-| ------------------------  | -------- 
-| [version](#version)       | Required 
-| [seedsPath](#seedspath)   | Optional 
-| [multisite](#multisite)   | Optional 
-| [url](#url)               | Optional 
-| [port](#port)             | Optional 
-| [dbPort](#dbport)         | Optional 
-| [configFile](#configfile) | Optional 
-| [config](#config)         | Optional 
-| [timezone](#timezone)     | Optional 
-| [muPlugins](#muplugins)   | Optional 
-| [wpContent](#wpcontent)   | Optional 
-| [locale](#locale)         | Optional
+| Property                  | Required | Default           
+| ------------------------  | -------- | -------
+| [version](#version)       | Required | 
+| [seedsPath](#seedspath)   | Optional | `cypress/seeds`
+| [multisite](#multisite)   | Optional | `false`
+| [url](#url)               | Optional | `http://localhost`
+| [port](#port)             | Optional | `80`
+| [dbPort](#dbport)         | Optional | `3306`
+| [configFile](#configfile) | Optional | `null`
+| [config](#config)         | Optional | `null`
+| [timezone](#timezone)     | Optional | `null`
+| [muPlugins](#muplugins)   | Optional | `null`
+| [wpContent](#wpcontent)   | Optional | `null`
+| [locale](#locale)         | Optional | `en_US`
 
 ## version
 
