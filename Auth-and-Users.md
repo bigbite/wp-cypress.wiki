@@ -58,3 +58,11 @@ Then to log in as this user in your cypress tests you can use the `switchUser` c
 ```js
 cy.switchUser('exampleuser');
 ```
+
+### Manual User Switching
+
+In some cases you may have situations where the login needs to go through the full process to execute any hooks or background processes as part of your site. The standard user switching method above will not work for these requirements. Instead a manual login will be required, forcing WP-Cypress to run through the `wp-login.php` rather than bypassing the authentication as outlined above. A manual login can simply be achieved by adding a password as the optional second parameter to `cy.switchUser()`.
+
+```js
+cy.switchUser('exampleuser', 'password123');
+```
