@@ -29,7 +29,7 @@ By default there are five users generated one for each default user role:
 
 ## Authentification
 
-To save time on tests and so you don't have to perform any login/authentification logic, by default login will be bypassed and the user will be logged in as the admin user. If you wish to change user you can use the cypress command `cy.switchUser('<username>')` to programatically switch users at specific points during your test.
+To save time on tests and so you don't have to perform any login/authentification logic, by default login will be bypassed and the user will be logged in as the admin user. If you wish to change user you can use the cypress command `cy.switchUser('<username>')` to programmatically switch users at specific points during your test.
 
 ## Creating a user
 
