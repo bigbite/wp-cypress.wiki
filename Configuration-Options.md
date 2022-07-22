@@ -1,6 +1,8 @@
 | Property                  | Required | Default           
 | ------------------------  | -------- | -------
 | [version](#version)       | Required | 
+| [themes] (#themes)        | Optional | `null`  |
+| [plugins] (#plugins)      | Optional | `null`  |
 | [seedsPath](#seedspath)   | Optional | `cypress/seeds`
 | [multisite](#multisite)   | Optional | `false`
 | [url](#url)               | Optional | `http://localhost`
@@ -19,6 +21,16 @@
 
 -   Type: any of the folllowing: `string` or `array`
 -   Example: `[5.4, 5.5]`
+
+## themes
+
+- Type: `string[]`
+- Example: `["./path/to/theme"]`
+
+## plugins
+
+- Type: `string[]`
+- Example: `["./path/to/plugin", "./another/path/to/plugin"]`
 
 ## seedsPath
 
