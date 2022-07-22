@@ -1,8 +1,8 @@
 | Property                  | Required | Default           
 | ------------------------  | -------- | -------
 | [version](#version)       | Required | 
-| [themes] (#themes)        | Optional | `null`  |
-| [plugins] (#plugins)      | Optional | `null`  |
+| [themes](#themes)         | Optional | `null`
+| [plugins](#plugins)       | Optional | `null`
 | [seedsPath](#seedspath)   | Optional | `cypress/seeds`
 | [multisite](#multisite)   | Optional | `false`
 | [url](#url)               | Optional | `http://localhost`
