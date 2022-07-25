@@ -2,10 +2,10 @@
 
 ## Requirements
 
-WP Cypress is an npm package that is designed to be installed on a per project basis. Please ensure your machine has the following requirements installed.
+WP Cypress is an NPM package that is designed to be installed on a per project basis. Please ensure your machine has the following requirements installed.
 
 - Node [version: `>=12.22.0`]
-- Yarn or npm
+- NPM
 - Docker
 
 ## Installation
@@ -13,18 +13,18 @@ WP Cypress is an npm package that is designed to be installed on a per project b
 1. Install cypress
 
 ```sh
-yarn add cypress --dev
+npm i cypress --save-dev
 ```
 2. Initialize cypress
 
 ```sh
-yarn run cypress open
+cypress open
 ```
 
 3. Install WP Cypress
 
 ```sh
-yarn add @bigbite/wp-cypress --dev
+npm i @bigbite/wp-cypress --save-dev
 
 ```
 4. Add the support file to `/cypress/support/index.js` 
@@ -48,7 +48,7 @@ module.exports = async (on, config) => {
 7. Start WP Cypress
 
 ```sh
-yarn run wp-cypress start
+wp-cypress start
 ```
 
 ## Configuration
@@ -155,19 +155,19 @@ Once installed, WP Cypress is executable from `./node_modules/.bin`. These comma
 
 Name |  Description | Example | Flags
 --- | --- | --- | ---
-start | Start a test environment | `yarn run wp-cypress start` | `--no-volumes`
-stop | Stop the current test environment | `yarn run wp-cypress stop` | 
-wp | Execute the WordPress CLI in the running container | `yarn run wp-cypress wp "cli version"` | 
+start | Start a test environment | `wp-cypress start` | `--no-volumes`
+stop | Stop the current test environment | `wp-cypress stop` | 
+wp | Execute the WordPress CLI in the running container | `wp-cypress wp "cli version"` | 
 
 By default, WP Cypress will run on port 80 and be available to access at `http://localhost` unless a custom port number is specified in the configuration options or you are using a multisite with custom domains and subdomains. In this case you should specify the `baseUrl` for cypress.
 
-Start a test environment by running `yarn run wp-cypress start` in your project root directory. This may take a while as it builds and starts a new docker container - however, subsequent builds will be quicker. 
+Start a test environment by running `wp-cypress start` in your project root directory. This may take a while as it builds and starts a new docker container - however, subsequent builds will be quicker. 
 
 **Note: If you make a change to the configuration, you will need to re-run `wp-cypress start` and restart cypress for the changes to take effect.** 
 
 ### Having Trouble?
 
-Try running `yarn run wp-cypress --help` or please refer to [Troubleshooting](https://github.com/bigbite/wp-cypress/wiki/Troubleshooting) for common issues.
+Try running `wp-cypress --help` or please refer to [Troubleshooting](https://github.com/bigbite/wp-cypress/wiki/Troubleshooting) for common issues.
 
 ### What next?
 
